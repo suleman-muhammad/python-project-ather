@@ -1,0 +1,10 @@
+{
+    "id": "sensor_amsterdam_001",
+    "location": "POINT(4.9041 52.3676)",
+    "metadata": {
+        "region": "Amsterdam",
+        "province": "North Holland",
+        "deployment_date": "2024-01-15",
+        "site_type": "urban_center"
+    }
+}
